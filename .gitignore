@@ -1,0 +1,31 @@
+# Local/editor files
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Secrets and account material
+.env
+.env.*
+*.key
+*.pem
+*token*
+*secret*
+*credential*
+
+# Raw or private experiment outputs
+sidecar/
+raw_outputs/
+generated_images/
+source_images/
+api_transcripts/
+logs/
+*.jsonl
+*.sqlite*
+
+# Runtime caches
+__pycache__/
+.pytest_cache/
+tmp/
+*.tmp
+
